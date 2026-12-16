@@ -1,0 +1,24 @@
+Group Policy Object: IT-Restrict-ControlPanel
+
+Created and linked in Group Policy Management:
+  right-click OU "IT", "Create a GPO in this domain, and Link it here..."
+
+Linked to:   OU=IT (lab.local)
+
+Setting (Group Policy Management Editor):
+  User Configuration
+    Policies
+      Administrative Templates
+        Control Panel
+          Prohibit access to Control Panel and PC settings = Enabled
+
+Should apply to:      users in OU=IT       (thabo)
+Should not apply to:  users in OU=Sales    (lerato, the control user)
+
+Checked on WIN-CLIENT with:
+  gpupdate /force
+  gpresult /r /scope user
+
+Result:
+  LAB\thabo   Applied Group Policy Objects: IT-Restrict-ControlPanel
+  LAB\Lerato  Applied Group Policy Objects: N/A

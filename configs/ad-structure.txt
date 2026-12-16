@@ -1,0 +1,27 @@
+Active Directory structure of lab.local - created in Active Directory Users and Computers (GUI)
+
+Organizational Units (Protect container from accidental deletion left at the default, ticked)
+  OU=IT
+  OU=Sales
+  OU=Workstations
+
+Users
+  Thabo Ndlovu     logon name: thabo     OU=IT
+  Lerato Khumalo   logon name: lerato    OU=Sales
+
+  Password options chosen for the lab only:
+    User must change password at next logon   UNTICKED
+    Password never expires                    TICKED
+  Passwords are not stored in this repository.
+
+Groups (scope Global, type Security)
+  GG-IT       in OU=IT      member: thabo
+  GG-Sales    in OU=Sales   member: lerato
+
+  Checked with Get-ADGroupMember:
+    CN=Thabo Ndlovu,OU=IT,DC=lab,DC=local
+    CN=Lerato Khumalo,OU=Sales,DC=lab,DC=local
+
+Computer account
+  WIN-CLIENT   joined with System Properties (sysdm.cpl)
+               moved from the default Computers container to OU=Workstations

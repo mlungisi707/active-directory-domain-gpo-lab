@@ -1,0 +1,26 @@
+Active Directory lab - machines and addressing
+Hypervisor: VMware Workstation Pro
+Network:    VMware LAN segment "AD-LAB" (isolated, no gateway, no DHCP)
+
+DC01
+  OS:        Windows Server 2025 Standard Evaluation
+  Role:      domain controller, DNS server, global catalog (single DC)
+  RAM / CPU: 3 GB at build time, lowered to 2 GB later / 2 CPU
+  Disk:      60 GB
+  Adapter 1: LAN segment AD-LAB, Windows name Ethernet0
+             192.168.50.10/24, no gateway, DNS 192.168.50.10 (itself)
+  Adapter 2: NAT, disabled inside Windows (Ethernet1), on purpose
+  Time zone: South Africa Standard Time (Pretoria)
+
+WIN-CLIENT
+  OS:        Windows 11 Enterprise LTSC 2024 Evaluation, x64
+  RAM / CPU: 4 GB for the install, lowered to 3 GB later / 2 CPU
+  Adapter:   LAN segment AD-LAB, Windows name Ethernet0
+             192.168.50.20/24, no gateway, DNS 192.168.50.10
+  Domain:    lab.local (joined), computer account in OU=Workstations
+
+Domain
+  DNS name:      lab.local
+  NetBIOS name:  LAB
+  Forest and domain functional level: Windows Server 2025
+  DSRM password: set during the wizard, not stored here

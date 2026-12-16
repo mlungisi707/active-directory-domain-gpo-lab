@@ -1,0 +1,26 @@
+DNS on DC01 - zones and records seen in DNS Manager and with Resolve-DnsName
+
+Forward lookup zones (both Active Directory-Integrated Primary, Running, DNSSEC Not Signed)
+  lab.local
+  _msdcs.lab.local
+Reverse lookup zones: none
+
+lab.local
+  SOA   dc01.lab.local.
+  NS    dc01.lab.local.
+  A     (same as parent folder)   192.168.50.10
+  A     dc01                      192.168.50.10
+  Folders: _msdcs, _sites, _tcp, _udp, DomainDnsZones, ForestDnsZones
+
+_msdcs.lab.local
+  Folders: dc, domains, gc, pdc
+  CNAME (name made of a GUID) -> dc01.lab.local.
+  dc / _tcp
+    _kerberos   SRV   [0][100][88]    dc01.lab.local.
+    _ldap       SRV   [0][100][389]   dc01.lab.local.
+
+Reading SRV data [priority][weight][port]: priority 0, weight 100, port 88 (Kerberos) or 389 (LDAP).
+
+Test answers from WIN-CLIENT and DC01 (Resolve-DnsName)
+  dc01.lab.local                      A     192.168.50.10
+  _ldap._tcp.dc._msdcs.lab.local      SRV   priority 0, weight 100, port 389, target dc01.lab.local

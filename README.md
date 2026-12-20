@@ -428,6 +428,10 @@ nltest /sc_verify:lab.local
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,100:10B981&height=140&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=24&fontColor=ffffff&fontAlignY=65)
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:047857,100:064E3B&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20Active%20Directory%20Domain%20and%20GPO%20Lab&descSize=14&descAlignY=78" width="100%" alt="footer banner"/>
+
+</div>
 
 </div>

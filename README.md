@@ -319,20 +319,7 @@ These are real problems met while building the lab.
 │   ├── dns-records.txt
 │   ├── ad-structure.txt
 │   └── gpo-it-restrict-controlpanel.txt
-└── images/
-    ├── 01-vmware-adapter-before.png        ├── 14-group-members.png
-    ├── 02-vmware-lan-segment.png           ├── 15-client-before-join.png
-    ├── 03-dc01-network-before.png          ├── 16-client-joined.png
-    ├── 04-dc01-network-after.png           ├── 17-computer-in-workstation.png
-    ├── 05-roles-before.png                 ├── 18-domain-user-login.png
-    ├── 06-roles-installed.png              ├── 19-gpresult-thabo.png
-    ├── 07-forest-wizard-script.png         ├── 20-gpresult-lerato.png
-    ├── 08-domain-in-server-manager.png     ├── 21-fault1-wrong-dns.png
-    ├── 09-dns-zones.png                    ├── 22-fault2-broken-trust.png
-    ├── 10-dns-a-record.png                 ├── 23-fault3-disabled-account.png
-    ├── 11-dns-srv-records.png              ├── 24-fault4-missing-srv.png
-    ├── 12-dns-resolve-commands.png         └── 25-fault5-netlogon-stopped.png
-    └── 13-aduc-before.png
+└── images/ 42 numbered evidence pictures
 ```
 
 The domain was built in graphical tools, so there is no device backup to copy, as there would be for a firewall. The four text files in `configs/` are written records of what was built. They were written from the screens and outputs in the figures above, not exported from the servers. They contain no passwords.
